@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang = "en">
+    <head>
+        <title>Conformance Test</title>
+        <style>
+
+            .main-body{
+            max-width: 1200px;
+            margin: 0 auto; 
+            padding-bottom: 100px;
+            }
+            
+    
+            img {
+                width: 20%; 
+                height: auto; 
+                display: block; 
+                margin-left: 70px ;
+            }
+            section {
+            margin-bottom: 30px; 
+            }
+         
+        </style>
+    </head>
+    
+    <body>
+        <div class="main-body">
+        <header>
+            <h1>
+                Conformance Test of the iiyama Website
+            </h1>
+        </header>
+
+        <nav>
+            <ul>
+                <li><a href="conformance.html">Conformance Test</a></li>
+                <li><a href="test.html">Test</a></li>
+                <li><a href="recommendations.html">Recommendations</a></li>
+            </ul>
+        </nav>
+
+        <section>
+            <h2>
+                Approach to Conformance Testing
+            </h2>    
+        </section>
+        
+        <section>
+            <!--<h3>
+                What is a conformance test?
+            </h3>-->
+            <p>
+                Conformance testing determines whether a website complies to specific standards, guidelines or specifications and ensures that the websites meet certain criteria. 
+                <!--There are 3 different conformance levels: A, AA, AAA, A being the lowest level and AAA being the highest-->
+            </p>
+            <p>
+                The accessibility evaluation engine WAVE by WebAIM was used in order to conduct the conformance test.
+                Other accessibility evaluation tools include: A-Tester by Evaluera Ltd, Functional Accessibility Evaluator 2.0 by University of Illinois at Urbana-Champaign and The va11ydette by Orange.
+
+            </p>
+            <p>
+                WAVE is a plugin tool that identifies accessibility issues and WCAG errors, helping authors ensure that their websites are accessible to people with various disabilities. 
+                Conducting the test with WAVE flagged any errors and alerts in a webpage, defining and indicating the number of each error/alert and showing exactly where it is in the report.
+                This was an efficient tool to analyse the webpage and assess its accessibility and usability according to the WCAG 2.2 AA standards.
+
+            </p>    
+        
+            <!--<h3>
+                What is a disability?
+            </h3>-->
+            <p>
+                “You’re disabled under the Equality Act 2010 if you have a physical or mental impairment that has a ‘substantial’ and ‘long-term’ negative effect on your ability to do normal daily activities.” <sup>1</sup>
+            </p>
+            <!--<p>
+                There are alternatives to the medical model of disability such as:
+                <ul>
+                    <li>Social model of disability: Being disabled by barriers in society </li>
+                    <li>Biopsychosocial model of disability: Three aspects: biological, psychological and social occupy roles in relative health or disease</li>
+                    <li>Human rights model of disability: Disability is a natural part of human diversity that must be respected and supported in all its forms
+                    </li>
+                </ul>
+            </p>-->
+            <!--<p>
+                There are approximately 16 million disabled people in the UK <sup>2</sup>, and 1.3 billion people worldwide <sup>3</sup> and not taking all these people into consideration would harm both these people as well as society itself as society could potentially lose billions of contributions and also suffer a negative financial impact on companies as a result of the limited user count.
+                 Commercial imperative. Furthermore, building accessible technologies can improve the overall experience of all users due to the effect of situational disabilities. 
+            </p>-->
+            <p>
+                Technology should not only be equal, but inclusive and equitable to users despite any permanent, temporary or situational disability.
+                <!--Equality is when everyone has equal access to technology whereas equity is when individual needs of people accessing technology are represented. 
+                Equity recognises that each person has different abilities and dedicates sufficient resources in order to reach an equal outcome.-->
+            </p>
+            <p>
+                A good example of this is Microsoft's Inclusive Design Toolkit:
+            </p>
+            
+                <img src="images/inclusive.png" alt = "Microsoft's Inclusive Design Toolkit"/>
+            
+            <!--<p>
+                This image clearly shows the different types of disability a person can face for example if we look at Hear, a permanent disability would be someone deaf, a temporary disability would be someone with an ear infection, and a situational disability would be someone in aloud environment, all causing a loss of hearing.
+                Hence why designing websites with disabilities in mind would be beneficial for users of all abilities as having subtitles for example on a video would be useful in the event of a situational disability and also provides more freedom of choice for users.
+            </p>-->
+
+
+        </section>
+        
+        <section>
+            <!--<h3>
+                Equality vs Equity:
+            </h3>-->
+            <!--<p>
+                Technology should not only be equal, but inclusive and equitable.
+                Equality is when everyone has equal access to technology whereas equity is when individual needs of people accessing technology are represented. 
+                Equity recognises that each person has different abilities and dedicates sufficient resources in order to reach an equal outcome.
+            </p>-->
+            <p>
+                “The difference between equity and equality is that equality is everyone get the same thing and equity is everyone get the things they deserve.” <sup>2</sup>
+                To integrate good accessibility and equity, we must ensure that we conform with the WCAG 2,2 at AA level.
+            </p>
+        </section>
+        
+        <section>
+            <h3>
+                The WCAG 2.2 
+            </h3>
+            <!--<p>
+                Web Content Accessibility Guidelines (WCAG) applies to any web content and is a highly influential means and an international standard to support regulation of websites.
+
+            </p>-->
+            <p>
+                There are 13+ WCAG guidelines makes content more accessible to people with various disabilities, which are organised by <strong>4 accessibility principles</strong>:
+                <ol>
+                    <li><strong>Perceivable:</strong> Content and interface must be displayed in a way that users can perceive in at least one of their senses</li>
+                    <li><strong>Operable:</strong> The user interface components must be built in a way that users can interact with</li>
+                    <li><strong>Understandable:</strong> The content and interface must be built in a way that users understand both the content and how to function the interface</li>
+                    <li><strong>Robust:</strong> The content can be interpreted by a wide variety of user agents</li>
+                </ol>
+                If websites conform to the AA level, it tends to comply with legal standards and it also aligns with the Equality Act 2010.
+            </p>
+            
+        </section>
+        
+        <h4>
+            References:
+        </h4>
+        <ol>
+            <li>Equality Act 2012 1(6) Available at: https://legislation.gov.uk/ukpga/2010/15/section/6 (Accessed:1/12/23)</li>
+            <li>Jonathan Shieber, For DeRay Mckesson, the Social Justice Movement Needs to Move from the Streets to the Statehouse, TECHCRUNCH ( June 6, 2017), https://techcrunch.com (Accessed:01/12/23)</li>
+            
+        </ol>
+        <br>
+        
+
+        
+        
+
+
+        
+    </div>    
+    </body>
+    
+</html>
+
+
+    
+
+   
